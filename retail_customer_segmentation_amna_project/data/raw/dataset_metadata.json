@@ -1,0 +1,28 @@
+{
+  "dataset_name": "Synthetic Online Retail Transactions",
+  "records": 150000,
+  "random_seed": 42,
+  "date_start": "2024-01-01 08:03:00",
+  "date_end": "2025-12-31 20:52:00",
+  "customers_created": 6250,
+  "invoices_created": 50000,
+  "products_created": 650,
+  "latent_customer_behaviour_profiles": {
+    "frequent_high_spend": "Recent, frequent purchasing with higher basket values",
+    "regular": "Fairly frequent purchases and medium-to-high basket values",
+    "recent_light": "Recent but relatively low-frequency purchases",
+    "at_risk": "Older last purchase with moderate past activity",
+    "lapsed": "Longer time since last purchase and lower purchase frequency"
+  },
+  "data_origin": "Fully synthetic; no real retailer or customer records",
+  "schema_note": "Invoice-line schema inspired by common online-retail transaction exports; not copied from UCI data",
+  "quality_injections": {
+    "cancellation_invoice_rate_target": 0.018,
+    "missing_customer_id_rate_target": 0.025,
+    "nonpositive_quantity_rate_target": 0.006,
+    "zero_price_rate_target": 0.003,
+    "duplicate_row_rate_target": 0.002
+  },
+  "currency": "GBP (simulated)",
+  "important": "Latent customer profiles are used only to simulate varied purchase histories and are not included as model features or target labels."
+}

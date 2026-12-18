@@ -1,0 +1,24 @@
+{
+  "raw_transaction_lines": 150000,
+  "missing_customer_id_rows": 3742,
+  "cancellation_invoice_rows": 2800,
+  "non_positive_quantity_rows": 926,
+  "non_positive_unit_price_rows": 417,
+  "invalid_invoice_date_rows": 0,
+  "duplicate_rows_removed": 298,
+  "clean_positive_sales_lines": 141955,
+  "unique_customers": 6250,
+  "unique_invoices": 48872,
+  "unique_products": 650,
+  "date_min": "2024-01-01 08:03:00",
+  "date_max": "2025-12-31 20:52:00",
+  "positive_sales_total_gbp": 10491567.54,
+  "rfm_customer_count": 6250,
+  "rfm_reference_date": "2026-01-01",
+  "currency": "GBP",
+  "rfm_definition": {
+    "Recency": "Days since the customer's most recent eligible purchase",
+    "Frequency": "Number of distinct completed invoices",
+    "Monetary": "Sum of positive sales line values (Quantity \u00d7 UnitPrice)"
+  }
+}

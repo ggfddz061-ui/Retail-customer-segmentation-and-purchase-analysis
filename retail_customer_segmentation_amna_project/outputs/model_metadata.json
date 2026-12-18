@@ -1,0 +1,25 @@
+{
+  "algorithm": "K-Means",
+  "selected_k": 2,
+  "selection_method": "Highest silhouette score over candidate k values",
+  "candidate_k_values": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "best_silhouette_score": 0.5171503501019556,
+  "inertia_at_selected_k": 7245.860283496064,
+  "customers_clustered": 6250,
+  "features": [
+    "Recency",
+    "Frequency",
+    "Monetary"
+  ],
+  "feature_transform": "log1p followed by StandardScaler",
+  "random_state": 42,
+  "note": "PCA coordinates are used only for visualization; clustering is performed in standardized three-feature RFM space."
+}
